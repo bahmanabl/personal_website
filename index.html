@@ -65,13 +65,13 @@
     nav { display: flex; flex-wrap: wrap; gap: 9px 26px; }
     nav a { font-size: 14px; color: var(--muted); text-decoration: none; font-weight: 550; }
     nav a:hover { color: var(--accent); text-decoration: underline; }
-    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 216px; align-items: center; gap: 64px; padding-block: 76px 66px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 280px; align-items: center; gap: 48px; padding-block: 76px 66px; }
     .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 11px; font-weight: 750; color: var(--accent); margin: 0 0 14px; }
     h1, h2, h3, p { margin-top: 0; }
     h1 { font-size: clamp(36px, 5.2vw, 58px); letter-spacing: -.055em; line-height: 1.06; margin-bottom: 18px; font-weight: 730; }
     .subtitle { font-size: clamp(17px, 2vw, 20px); color: var(--muted); margin-bottom: 22px; }
     .intro { max-width: 620px; margin-bottom: 25px; }
-    .portrait { display: block; width: 216px; height: 216px; object-fit: cover; object-position: center; border-radius: 24px; border: 1px solid var(--line); }
+    .portrait { display: block; width: 280px; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center; border-radius: 24px; border: 1px solid var(--line); }
     .links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .link-button { display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; border: 1px solid var(--line); background: #fff; border-radius: 8px; text-decoration: none; color: var(--accent); font-weight: 650; font-size: 13px; transition: background .15s, border-color .15s; }
     .link-button:hover { background: var(--soft); border-color: #a5bfad; }
@@ -95,18 +95,22 @@
     .footer { border-top: 1px solid var(--line); }
     .footer .wrap { display: flex; gap: 16px; justify-content: space-between; align-items: center; flex-wrap: wrap; padding-block: 24px 36px; color: var(--muted); font-size: 13px; }
     .footer a { font-weight: 550; }
+    @media(max-width: 860px) {
+      .hero { grid-template-columns: minmax(0, 1fr) 200px; gap: 28px; padding-block: 46px; }
+      .portrait { width: 200px; align-self: center; border-radius: 20px; }
+    }
     @media(max-width: 760px) {
-      .hero { grid-template-columns: minmax(0, 1fr) 145px; gap: 27px; padding-block: 46px; }
-      .portrait { width: 145px; height: 145px; align-self: start; margin-top: 28px; border-radius: 18px; }
       .research-grid { grid-template-columns: 1fr; }
       .research-card { padding: 19px; }
+    }
+    @media(max-width: 640px) {
+      .hero { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 26px; padding-block: 34px 36px; }
+      .portrait { width: 230px; align-self: center; margin: 0; }
     }
     @media(max-width: 510px) {
       .wrap { width: calc(100% - 36px); }
       .header .wrap { flex-direction: column; align-items: flex-start; gap: 9px; padding-block: 15px; }
       nav { gap: 8px 17px; }
-      .hero { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 20px; padding-block: 34px 36px; }
-      .portrait { width: 112px; height: 112px; margin: 0; }
       .hero h1 { font-size: 38px; }
       .section-heading { flex-wrap: wrap; gap: 8px; }
 
@@ -141,7 +145,7 @@
           <a class="link-button" href="https://github.com/bahmanabl" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
         </div>
       </div>
-      <img class="portrait" src="bahman.png" alt="Bahman Abolhassani (بهمن ابوالحسنی)" width="216" height="216">
+      <img class="portrait" src="bahman.png" alt="Bahman Abolhassani (بهمن ابوالحسنی)" width="280" height="280">
     </div>
     <section id="research">
       <div class="section-heading"><h2>Research interests</h2></div>
