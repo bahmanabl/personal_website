@@ -2,176 +2,178 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Bahman Abolhassani</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bahman Abolhassani | Research</title>
+  <meta name="description" content="Bahman Abolhassani (بهمن ابوالحسنی). Research in machine learning, intelligent systems, and wireless networks.">
+  <link rel="canonical" href="https://bahmanabolhassani.com/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bahman Abolhassani | Research">
+  <meta property="og:description" content="Research in machine learning, intelligent systems, and wireless networks.">
+  <meta property="og:url" content="https://bahmanabolhassani.com/">
+  <meta property="og:image" content="https://bahmanabolhassani.com/bahman.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://bahmanabolhassani.com/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://bahmanabolhassani.com/#bahman",
+      "name": "Bahman Abolhassani",
+      "alternateName": "بهمن ابوالحسنی",
+      "url": "https://bahmanabolhassani.com/",
+      "image": "https://bahmanabolhassani.com/bahman.png",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=f1oOQvQAAAAJ&hl=en",
+        "https://www.linkedin.com/in/bahmanabolhassani",
+        "https://github.com/bahmanabl"
+      ]
+    }
+  }
+  </script>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background: #f4f4f4;
-      color: #333;
-      line-height: 1.6;
+    :root {
+      color-scheme: light;
+      --ink: #24332e;
+      --muted: #596860;
+      --accent: #216149;
+      --accent-deep: #174a36;
+      --paper: #fbfcfa;
+      --line: #dfe7e1;
+      --soft: #eff5ef;
     }
-    header {
-      background: white;
-      padding: 1rem 2rem;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { color: var(--accent-deep); }
+    a:focus-visible { outline: 3px solid #6c9c82; outline-offset: 5px; border-radius: 3px; }
+    .wrap { width: min(100% - 48px, 1010px); margin-inline: auto; }
+    .header { border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 23px; }
+    .brand { font-size: 15px; font-weight: 750; color: var(--ink); text-decoration: none; letter-spacing: -.02em; }
+    nav { display: flex; flex-wrap: wrap; gap: 9px 26px; }
+    nav a { font-size: 14px; color: var(--muted); text-decoration: none; font-weight: 550; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 216px; align-items: center; gap: 64px; padding-block: 76px 66px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 11px; font-weight: 750; color: var(--accent); margin: 0 0 14px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-size: clamp(36px, 5.2vw, 58px); letter-spacing: -.055em; line-height: 1.06; margin-bottom: 18px; font-weight: 730; }
+    .subtitle { font-size: clamp(17px, 2vw, 20px); color: var(--muted); margin-bottom: 22px; }
+    .intro { max-width: 620px; margin-bottom: 25px; }
+    .portrait { display: block; width: 216px; height: 216px; object-fit: cover; object-position: center; border-radius: 24px; border: 1px solid var(--line); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .link-button { display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; border: 1px solid var(--line); background: #fff; border-radius: 8px; text-decoration: none; color: var(--accent); font-weight: 650; font-size: 13px; transition: background .15s, border-color .15s; }
+    .link-button:hover { background: var(--soft); border-color: #a5bfad; }
+    .link-button svg { width: 13px; height: 13px; flex-shrink: 0; }
+    section { padding-block: 36px 42px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+    .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 23px; }
+    h2 { font-size: 27px; line-height: 1.25; letter-spacing: -.035em; margin: 0; font-weight: 720; }
+    h3 { font-size: 18px; line-height: 1.35; letter-spacing: -.02em; margin-bottom: 8px; }
+    .section-heading a { font-size: 14px; font-weight: 600; }
+    .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .research-card { background: #fff; border: 1px solid var(--line); border-radius: 13px; padding: 22px; }
+    .research-card p { font-size: 14px; line-height: 1.65; color: var(--muted); margin: 0; }
+    .research-icon { width: 30px; height: 30px; margin-bottom: 15px; color: var(--accent); }
+
+    .publications { padding: 0; margin: 0; list-style: none; }
+    .publications li { display: grid; grid-template-columns: minmax(0,1fr) 140px; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: start; }
+    .publications li:first-child { padding-top: 0; }
+    .publications li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .paper-title { font-weight: 580; line-height: 1.5; }
+    .venue { text-align: right; font-size: 13px; color: var(--muted); line-height: 1.7; }
+    .footer { border-top: 1px solid var(--line); }
+    .footer .wrap { display: flex; gap: 16px; justify-content: space-between; align-items: center; flex-wrap: wrap; padding-block: 24px 36px; color: var(--muted); font-size: 13px; }
+    .footer a { font-weight: 550; }
+    @media(max-width: 760px) {
+      .hero { grid-template-columns: minmax(0, 1fr) 145px; gap: 27px; padding-block: 46px; }
+      .portrait { width: 145px; height: 145px; align-self: start; margin-top: 28px; border-radius: 18px; }
+      .research-grid { grid-template-columns: 1fr; }
+      .research-card { padding: 19px; }
     }
-    nav {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
+    @media(max-width: 510px) {
+      .wrap { width: calc(100% - 36px); }
+      .header .wrap { flex-direction: column; align-items: flex-start; gap: 9px; padding-block: 15px; }
+      nav { gap: 8px 17px; }
+      .hero { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 20px; padding-block: 34px 36px; }
+      .portrait { width: 112px; height: 112px; margin: 0; }
+      .hero h1 { font-size: 38px; }
+      .section-heading { flex-wrap: wrap; gap: 8px; }
+
+      .publications li { grid-template-columns: 1fr; gap: 4px; }
+      .venue { text-align: left; }
+      section { padding-block: 29px 32px; }
     }
-    nav a {
-      text-decoration: none;
-      color: #0073b1;
-      font-weight: bold;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    .container {
-      max-width: 800px;
-      margin: auto;
-      padding: 2rem;
-      background: white;
-      margin-top: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-    section {
-      margin-bottom: 3rem;
-    }
-    img.profile {
-      width: 150px;
-      height: 150px;
-      object-fit: cover;
-      border-radius: 50%;
-      margin-bottom: 1rem;
-    }
-    .links a {
-      margin-right: 15px;
-      text-decoration: none;
-      color: #0073b1;
-    }
-    .links a:hover {
-      text-decoration: underline;
-    }
+    @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#blog">Blog</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#about">Bahman Abolhassani</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+      </nav>
+    </div>
   </header>
-
-  <div class="container">
-    <center>
-      <img src="bahman.png" alt="Bahman Abolhassani" class="profile">
-      <h1>Bahman Abolhassani</h1>
-      <p>Presidential Postdoctoral Fellow· Research Scientist</p>
-      <div class="links">
-        <a href="https://scholar.google.com/citations?user=f1oOQvQAAAAJ&hl=en" target="_blank">Google Scholar</a>
-        <a href="https://www.linkedin.com/in/bahmanabolhassani" target="_blank">LinkedIn</a>
-        <a href="https://github.com/bahmanabl" target="_blank">GitHub</a>
+  <main class="wrap">
+    <div id="about" class="hero">
+      <div>
+        <p class="eyebrow">Research &amp; engineering</p>
+        <h1>Bahman Abolhassani</h1>
+        <p class="subtitle">Machine learning, intelligent systems, and wireless networks.</p>
+        <p class="intro">I’m interested in developing practical systems grounded in theory. I earned my Ph.D. in Electrical and Computer Engineering at The Ohio State University and was a Presidential Postdoctoral Fellow at Virginia Tech.</p>
+        <div class="links">
+          <a class="link-button" href="https://scholar.google.com/citations?user=f1oOQvQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          <a class="link-button" href="https://www.linkedin.com/in/bahmanabolhassani" target="_blank" rel="noopener noreferrer">LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          <a class="link-button" href="https://github.com/bahmanabl" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        </div>
       </div>
-    </center>
-  </div>
-
-  <div class="container">
-    <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I’m currently a Presidential Postdoctoral Fellow at Virginia Tech, where I’m collaborating with the Link + License + Launch department to commercialize a GPU-based ultra-fast scheduler. We’ve secured a proof-of-concept grant and are actively working toward launching a startup around this technology.
-    </p>
-    <p>
-      As a researcher, I work at the intersection of machine learning and wireless communications. My recent projects include using reinforcement learning to counteract jamming attacks, optimizing URLLC/eMBB multiplexing strategies, and reducing the cost of LLM APIs through efficient caching techniques.
-    </p>
-    <p>
-      I’m passionate about building practical systems grounded in solid theoretical foundations.
-    </p>
+      <img class="portrait" src="bahman.png" alt="Bahman Abolhassani (بهمن ابوالحسنی)" width="216" height="216">
+    </div>
+    <section id="research">
+      <div class="section-heading"><h2>Research interests</h2></div>
+      <div class="research-grid">
+        <article class="research-card">
+          <svg class="research-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8m7-8-5 8"/></svg>
+          <h3>Machine learning</h3>
+          <p>Reinforcement learning, multi-agent learning, and model-based approaches to decision-making.</p>
+        </article>
+        <article class="research-card">
+          <svg class="research-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8a12 12 0 0 1 16 0M7 12a7.5 7.5 0 0 1 10 0m-7 4a3 3 0 0 1 4 0"/><circle cx="12" cy="20" r=".9" fill="currentColor"/></svg>
+          <h3>Networked systems</h3>
+          <p>Resource allocation, wireless networks, and efficient delivery of dynamic content.</p>
+        </article>
+        <article class="research-card">
+          <svg class="research-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>
+          <h3>Applied AI</h3>
+          <p>Language model applications, efficient inference workflows, and practical AI tools.</p>
+        </article>
+      </div>
     </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <ul>
-        <li><strong>Ultrafast Scheduler for 5G/NextG:</strong> A GPU-accelerated scheduler for real-time radio networks.</li>
-        <li><strong>RL-based URLLC/eMBB Puncturing:</strong> Reinforcement learning for traffic multiplexing in 5G systems.</li>
-        <li><strong>Multi Agent Reinforcement Learning for Cobatting ammer and Interference over the wireless edge:</strong> We developed off-policy and on-policy approached and compared their advantages and disadvantages.</li>
-      </ul>
-    </section>
-
     <section id="publications">
-      <h2>Publications</h2>
-      <ul>
-        <li><strong>Model-Based and Model-Free Learning-Based Caching for Dynamic Content</strong> – MILCOM 2024</li>
-        <li><strong>Cyrus: A DRL-based puncturing solution to URLLC/eMBB multiplexing in O-RAN</strong> – ICCCN 2024</li>
-        <li><strong>Optimal push and pull-based edge caching for dynamic content</strong> – IEEE/ACM TON 2024</li>
-        <li><strong>SwiftCache: Model-based learning for dynamic content caching in CDNs</strong> – arXiv preprint 2024</li>
-        <li><strong>Optimal load-splitting and distributed-caching for dynamic content over the wireless edge</strong> – IEEE/ACM TON 2023</li>
-        <li><strong>Fresh caching of dynamic content over the wireless edge</strong> – IEEE/ACM TON 2022</li>
-        <li><strong>Single vs distributed edge caching for dynamic content</strong> – IEEE/ACM TON 2021</li>
-        <li><strong>Optimal load-splitting and distributed-caching for dynamic content</strong> – WiOpt 2021</li>
-        <li><strong>Fresh caching for dynamic content</strong> – IEEE INFOCOM 2021</li>
-        <li><strong>Delay gain analysis of wireless multicasting for content distribution</strong> – IEEE/ACM TON 2020</li>
-        <li><strong>Achieving freshness in single/multi-user caching of dynamic content</strong> – WiOpt 2020</li>
-        <li><strong>Wireless multicasting for content distribution: Stability and delay gain analysis</strong> – IEEE INFOCOM 2019</li>
-        <li><strong>Statistical studies of fading in underwater wireless optical channels</strong> – IEEE Transactions on Communications 2018</li>
-        <li><strong>Resource Allocation in Ultra-low Latency and Ultra-reliable 5G Wireless Networks</strong> – Sharif University Thesis, 2017</li>
+      <div class="section-heading">
+        <h2>Selected publications</h2>
+        <a href="https://scholar.google.com/citations?user=f1oOQvQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">All publications ↗</a>
+      </div>
+      <ul class="publications">
+        <li><span class="paper-title">Model-Based and Model-Free Learning-Based Caching for Dynamic Content</span><span class="venue">MILCOM · 2024</span></li>
+        <li><span class="paper-title">Cyrus: A DRL-based puncturing solution to URLLC/eMBB multiplexing in O-RAN</span><span class="venue">ICCCN · 2024</span></li>
+        <li><span class="paper-title">Optimal push and pull-based edge caching for dynamic content</span><span class="venue">IEEE/ACM ToN · 2024</span></li>
+        <li><span class="paper-title">Optimal load-splitting and distributed-caching for dynamic content over the wireless edge</span><span class="venue">IEEE/ACM ToN · 2023</span></li>
+        <li><span class="paper-title">Fresh caching of dynamic content over the wireless edge</span><span class="venue">IEEE/ACM ToN · 2022</span></li>
       </ul>
     </section>
-
-
-
-    <section id="education">
-      <h2>Education</h2>
-      <ul>
-        <li><strong>Ph.D. in Electrical and Computer Engineering</strong>, The Ohio State University – Aug. 2017 – May. 2023</li>
-        <li><strong>Master’s Degree in Electrical and Computer Engineering</strong>, Sharif University of Technology – Sep. 2015 – Aug. 2017</li>
-        <li><strong>Bachelor’s Degree in Electrical and Computer Engineering</strong>, Sharif University of Technology – Sep. 2010 – Sep. 2015</li>
-      </ul>
-    </section>
-
-    <section id="experience">
-      <h2>Work Experience</h2>
-      <ul>
-        <li><strong>Presidential Postdoctoral Fellow</strong>, Virginia Tech – May 2023 – Present
-          <ul>
-            <li>Led the commercialization of a state-of-the-art scheduler for NextG networks.</li>
-            <li>Authored and submitted multiple federal and state grant proposals.</li>
-          </ul>
-        </li>
-        <li><strong>Research Assistant</strong>, IPS Lab – Aug 2017 – May 2023
-          <ul>
-            <li>Designed ML algorithms for optimizing caching and latency in IoT networks.</li>
-          </ul>
-        </li>
-        <li><strong>Research Assistant</strong>, ONRL – Sep 2015 – Aug 2017
-          <ul>
-            <li>Simulated and modeled underwater optical wireless channels under turbulence.</li>
-          </ul>
-        </li>
-      </ul>
-    </section>
-
-    <section id="blog">
-      <h2>Blog</h2>
-      <p>Coming soon! I'll be sharing thoughts on AI research, engineering workflows, and lessons from books I read.</p>
-    </section>
-
-    <section id="contact">
-      <h2>Get In Touch</h2>
-      <p>You can reach me at <a href="mailto:your@email.com">your@email.com</a> or message me on <a href="https://www.linkedin.com/in/bahmanabolhassani">LinkedIn</a>.</p>
-    </section>
-  </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bahman Abolhassani</span>
+      <a href="https://www.linkedin.com/in/bahmanabolhassani" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+    </div>
+  </footer>
 </body>
 </html>
